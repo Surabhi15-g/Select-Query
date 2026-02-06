@@ -1,0 +1,7 @@
+SELECT DISTINCT name, department
+FROM students
+WHERE marks BETWEEN 60 AND 90
+  AND department IN ('CSE', 'ECE')
+  AND name LIKE 'A%'
+ORDER BY marks DESC
+LIMIT 5;
